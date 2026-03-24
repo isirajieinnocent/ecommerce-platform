@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: auth-service-config
+  namespace: ecommerce
+data:
+  PORT: "8001"
+  GIN_MODE: "release"
+  DB_HOST: "postgres.ecommerce.svc.cluster.local"
+  DB_PORT: "5432"
+  DB_NAME: "auth_db"
+  REDIS_HOST: "redis.ecommerce.svc.cluster.local"
+  REDIS_PORT: "6379"
+  JWT_ISSUER: "ecommerce-auth-service"
+  LOG_LEVEL: "info"
