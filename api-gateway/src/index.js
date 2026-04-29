@@ -34,6 +34,10 @@ app.use((req, res, next) => {
 
 // Health check (no auth required)
 app.get('/health', (req, res) => {
+  /*This route doesn't really check the health of the system?
+  * In my opinion, if we can somehow aggregate all services health check endpoint here
+  * then it might live upto it name
+  * */
   res.json({ status: 'healthy', service: 'api-gateway', timestamp: new Date().toISOString() });
 });
 
